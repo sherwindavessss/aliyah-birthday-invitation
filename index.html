@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f8dff1" />
+  <title>Aliyah's Magical First Birthday</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <audio id="birthdayAudio" src="mlp-theme-song.mp3" loop preload="auto"></audio>
+  <button class="music-toggle" id="musicToggle" aria-label="Toggle music" title="Toggle music">♫</button>
+
+  <main>
+    <!-- PAGE ONE -->
+    <section class="screen welcome-screen active" id="welcome">
+      <div class="sky-glow"></div>
+      <div class="rainbow rainbow-one"></div>
+      <div class="rainbow rainbow-two"></div>
+      <div class="cloud cloud-a"></div>
+      <div class="cloud cloud-b"></div>
+      <div class="cloud cloud-c"></div>
+      <div class="sparkle sparkle-a">✦</div>
+      <div class="sparkle sparkle-b">✧</div>
+      <div class="sparkle sparkle-c">✦</div>
+      <div class="sparkle sparkle-d">✧</div>
+
+      <div class="welcome-copy">
+        <p class="eyebrow">A little magic is on its way...</p>
+        <h1>You're invited to<br><span>Aliyah's</span> wonderland!</h1>
+        <p class="welcome-subtitle">A tiny star is turning ONE!</p>
+      </div>
+
+      <div class="portrait-wrap">
+        <div class="portrait-halo"></div>
+        <img class="aliyah-portrait" src="Aliyah-front.png" alt="Aliyah" />
+        <span class="floating-heart heart-one">♡</span>
+        <span class="floating-heart heart-two">✧</span>
+      </div>
+
+      <button class="pony-cta" id="tourButton">
+        <span class="pony-emoji" aria-hidden="true">🦄</span>
+        <span class="cta-copy"><strong>Click me!</strong><small>For a tour of something magical</small></span>
+        <span class="cta-arrow" aria-hidden="true">➜</span>
+      </button>
+      <p class="tiny-hint">Tap the little pony to begin your adventure</p>
+    </section>
+
+    <!-- PAGE TWO -->
+    <section class="screen invitation-screen" id="invitation" aria-hidden="true">
+      <div class="page-two-sky"></div>
+      <header class="page-header">
+        <p class="eyebrow">A day filled with friendship and magic</p>
+        <h2>Come celebrate<br><span>Aliyah's First Birthday!</span></h2>
+        <p class="header-note">One whole year of giggles, cuddles, and sunshine.</p>
+      </header>
+
+      <section class="photo-carousel-section" aria-label="Photos of Aliyah">
+        <div class="section-kicker">♡ Our little birthday star ♡</div>
+        <div class="photo-carousel" id="photoCarousel">
+          <div class="photo-track">
+            <img src="a1.png" alt="Aliyah photo 1">
+            <img src="a2.png" alt="Aliyah photo 2">
+            <img src="a3.png" alt="Aliyah photo 3">
+            <img src="a4.png" alt="Aliyah photo 4">
+            <img src="a5.png" alt="Aliyah photo 5">
+            <img src="a6.png" alt="Aliyah photo 6">
+          </div>
+        </div>
+        <div class="carousel-dots" id="carouselDots" aria-label="Choose a photo"></div>
+      </section>
+
+      <section class="details-card">
+        <div class="card-sparkle">✦</div>
+        <p class="section-kicker">Save the date</p>
+        <h3>Let's make magical memories!</h3>
+        <div class="detail-grid">
+          <div class="detail-item">
+            <span class="detail-icon">📅</span>
+            <span class="detail-label">When</span>
+            <strong>Tuesday, December 22, 2026</strong>
+          </div>
+          <div class="detail-item">
+            <span class="detail-icon">⏰</span>
+            <span class="detail-label">Time</span>
+            <strong>3:00 PM</strong>
+          </div>
+          <div class="detail-item">
+            <span class="detail-icon">📍</span>
+            <span class="detail-label">Where</span>
+            <strong>McDonald's Meycauayan<br>Bulacan</strong>
+          </div>
+        </div>
+        <div class="map-float">
+          <img src="meyc-map.png" alt="Map to McDonald's Meycauayan, Bulacan">
+          <span class="map-caption">Find your way to the fun!</span>
+        </div>
+      </section>
+
+      <section class="dress-code-section">
+        <p class="section-kicker">A little color, a lot of magic</p>
+        <h3>Dress code inspiration</h3>
+        <p class="dress-intro">Come in your favorite pastel colors inspired by the ponies!</p>
+        <div class="pony-dress-grid">
+          <figure><img src="ponies/twilight.png" alt="Twilight Sparkle color inspiration"><figcaption>Twilight</figcaption></figure>
+          <figure><img src="ponies/pinkie.png" alt="Pinkie Pie color inspiration"><figcaption>Pinkie</figcaption></figure>
+          <figure><img src="ponies/fluttershy.png" alt="Fluttershy color inspiration"><figcaption>Fluttershy</figcaption></figure>
+          <figure><img src="ponies/rainbow.png" alt="Rainbow Dash color inspiration"><figcaption>Rainbow</figcaption></figure>
+          <figure><img src="ponies/applejack.png" alt="Applejack color inspiration"><figcaption>Applejack</figcaption></figure>
+          <figure><img src="ponies/rarity.png" alt="Rarity color inspiration"><figcaption>Rarity</figcaption></figure>
+        </div>
+        <p class="dress-note">Any pastel shade is perfect. Just come comfy and celebration-ready! 🌈</p>
+      </section>
+
+      <section class="closing-card">
+        <div class="closing-stars">✧ ✦ ✧</div>
+        <h3>We can't wait to celebrate with you!</h3>
+        <p>Let's make Aliyah's very first birthday a day to remember.</p>
+        <button class="confetti-button" id="confettiButton">Send some birthday magic ✨</button>
+        <p class="signature">With love, Aliyah's family</p>
+      </section>
+      <footer>Made with ♡ for Aliyah's first trip around the sun</footer>
+    </section>
+  </main>
+
+  <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
